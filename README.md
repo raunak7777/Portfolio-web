@@ -13,7 +13,7 @@ npm run lint
 npm run build   # production build, the same one Vercel runs
 ```
 
-## Edit content
+## Edit content 
 
 All text, links and images live in [`src/lib/portfolio.ts`](src/lib/portfolio.ts). In the About story, wrap a phrase in `**…**` to highlight it.
 
