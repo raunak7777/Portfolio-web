@@ -1,0 +1,8 @@
+export { About } from "./about"
+export { Certifications } from "./certifications"
+export { Contact } from "./contact"
+export { Education } from "./education"
+export { Experience } from "./experience"
+export { Projects } from "./projects"
+export { Publications } from "./publications"
+export { Skills } from "./skills"
